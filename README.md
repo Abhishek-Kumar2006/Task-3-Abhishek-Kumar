@@ -114,6 +114,15 @@ python india_travel_recommender.py
 - Add an **onboarding quiz** to bootstrap new-user profiles instead of requiring manual tag selection
 - Deploy publicly via [Streamlit Community Cloud](https://streamlit.io/cloud)
 
+
+## 📜 License
+
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+
+## 👤 Author
+
+**Abhishek-Kumar2006**
+GitHub: [@Abhishek-Kumar2006](https://github.com/Abhishek-Kumar2006)
 ---
 
 ## 🙏 Credits
