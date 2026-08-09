@@ -6,14 +6,6 @@ Built as **Project 3 (AI Recommendation Logic)** for the DecodeLabs Artificial I
 
 ---
 
-## 📸 Screenshot
-
-![India Travel Recommender — Streamlit App](assets/streamlit_app_screenshot.png)
-
-*Searching "Beach, Adventure" returns ranked matches with a live match % score, place details, and sidebar filters for state, entrance fee, and rating.*
-
----
-
 ## ✨ Features
 
 - **Interest-based matching** — pick from 78 place types and 25 significance tags (Temple, Beach, Fort, Wildlife, Adventure, Historical, etc.), or type your own free-text keywords
